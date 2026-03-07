@@ -1,6 +1,6 @@
 # Hello, I'm RefineM.
 
-### [My Personal Page](https://refinem.github.io/) | [Zhihu](https://www.zhihu.com/people/duo-shao-46-44)
+### [Personal Page](https://refinem.github.io/)
 
 
 <!-- ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=RefineM)
